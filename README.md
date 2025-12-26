@@ -16,3 +16,6 @@ Python, Flask, Pandas, Matplotlib
 ## How to Run
 pip install -r requirements.txt  
 python app.py
+
+## Images of Results
+<img width="834" height="458" alt="image" src="https://github.com/user-attachments/assets/decc349d-357f-450a-87a3-15f9d27353cb" />
