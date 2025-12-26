@@ -1,0 +1,4 @@
+Total Transactions: 1500
+Total Failures: 194
+Failure Rate: 12.93%
+Peak Failure Hour: 10

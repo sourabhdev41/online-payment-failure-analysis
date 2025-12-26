@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Results</title>
+</head>
+<body class="container mt-5">
+  <h3>Analysis Results</h3>
+  <p><strong>Failure Rate:</strong> {{ rate }}%</p>
+  <p><strong>Peak Failure Hour:</strong> {{ peak }}:00</p>
+
+  <img src="/static/plots/failure_rate.png" width="400">
+  <img src="/static/plots/peak_hours.png" width="400">
+</body>
+</html>
